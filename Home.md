@@ -51,6 +51,6 @@
 
 ## Сущности AIBattle (компьютерных боев)
 
-Структура базы данных сайта AIBattle. _TODO:_ Найти похожие сущности в вышестоящем списке и перенести оставшиеся.
+ _TODO:_ Найти похожие сущности в вышестоящем списке и перенести оставшиеся.
  
-![](https://www.dropbox.com/s/34691txorgyhzet/diagram.png?dl=0)
+[Структура базы данных сайта AIBattle.](https://www.dropbox.com/s/34691txorgyhzet/diagram.png?dl=0)
